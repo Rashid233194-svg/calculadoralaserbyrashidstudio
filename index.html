@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CutCalc</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">⚡ CutCalc</div>
+
+<div class="card">
+
+<h3>📦 Material</h3>
+<input id="precioMaterial" placeholder="Precio material">
+<input id="anchoPlaca" placeholder="Ancho placa">
+<input id="altoPlaca" placeholder="Alto placa">
+
+<h3>📐 Pieza</h3>
+<input id="anchoPieza" placeholder="Ancho pieza">
+<input id="altoPieza" placeholder="Alto pieza">
+
+<h3>➕ Extras</h3>
+
+<div class="extra">
+<button onclick="toggle('pintura')">🎨 Pintura</button>
+<div id="pintura" class="contenido">
+<input id="pinturaInput" placeholder="Costo pintura">
+</div>
+</div>
+
+<div class="extra">
+<button onclick="toggle('vinil')">🧷 Vinil</button>
+<div id="vinil" class="contenido">
+<input id="vinilInput" placeholder="Costo vinil">
+</div>
+</div>
+
+<div class="extra">
+<button onclick="toggle('embalaje')">📦 Embalaje</button>
+<div id="embalaje" class="contenido">
+<input id="embalajeInput" placeholder="Costo embalaje">
+</div>
+</div>
+
+<div class="extra">
+<button onclick="toggle('envio')">🚚 Envío</button>
+<div id="envio" class="contenido">
+<input id="envioInput" placeholder="Costo envío">
+</div>
+</div>
+
+<div class="extra">
+<button onclick="toggle('grabadoBox')">🔥 Grabado</button>
+<div id="grabadoBox" class="contenido">
+<input type="range" id="grabado" min="13" max="18" value="13" oninput="actualizarGrabado()">
+<div id="grabadoTxt">Simple (13%)</div>
+</div>
+</div>
+
+<div class="extra">
+<button onclick="toggle('luzBox')">⚡ Luz</button>
+<div id="luzBox" class="contenido">
+<input id="watts" placeholder="Watts máquina">
+<input id="kwh" value="2.5" placeholder="Costo kWh">
+</div>
+</div>
+
+<input id="extraManual" placeholder="Extra adicional">
+
+<h3>⚙️ Producción</h3>
+<input id="tiempo" placeholder="Tiempo (minutos)">
+<input id="minuto" placeholder="Costo por minuto">
+<input id="ganancia" placeholder="Ganancia %">
+
+<div class="botones">
+<button onclick="calcular()">Calcular</button>
+<button onclick="enviar()">WhatsApp</button>
+</div>
+
+<div id="resultado" class="resultado"></div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
